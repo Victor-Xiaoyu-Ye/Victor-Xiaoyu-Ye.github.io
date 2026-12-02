@@ -104,6 +104,9 @@ skills:
   - name: Interests
     items:
       - name: Swimming
+      - name: Sea Fishing
+      - name: Tennis
+      - name: Golf
 
 languages:
   - name: Chinese
